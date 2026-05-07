@@ -1,0 +1,48 @@
+# Parsed game assets - never commit
+rust_parsed_items/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+backend/.venv/
+backend/venv/
+backend/env/
+backend/ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Backend - exclude everything except specific files
+backend/*
+!backend/root.py
+!backend/parserRust.py
+!backend/requirements.txt
+!backend/README.md
+
+# User data and configs
+backend/users_data.json
+backend/rustplus.py.config.json
+backend/*.html
+
+# Test files
+backend/test*.py
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
